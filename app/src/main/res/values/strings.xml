@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RF Analyzer</string>
+    <string name="about_screen_html"><![CDATA[
+Copyright &#169; 2025 Dennis Mantz<br /><br />
+
+<h1>关于本应用</h1>
+RF Analyzer 是一款开源频谱分析仪，让您能够将 SDR 硬件与 Android 设备配合使用。
+详细说明请参阅 <a href=https://demantz.github.io/RFAnalyzer/>
+用户手册</a>。
+
+查看<a href=https://raw.githubusercontent.com/demantz/RFAnalyzer/master/changelog.txt>
+更新日志</a>。
+
+<h1>简体中文汉化</h1>
+汉化作者: lzh173 (BI7KGA)<br /><br />
+本汉化版本由社区维护，可能不会与原版同步更新。
+<br /><br />
+
+<h1>获取 Beta 版本</h1>
+如果您想通过测试 Beta 版本来帮助开发者，可以加入 Google Play 上的 Beta 计划：<br />
+<a href=https://play.google.com/apps/testing/com.mantz_it.rfanalyzer>
+https://play.google.com/apps/testing/com.mantz_it.rfanalyzer</a>
+
+<h1>报告 Bug</h1>
+如果您发现任何 Bug、翻译错误，或者想请求新功能，请使用项目的 GitHub 页面：<br />
+<a href=https://github.com/demantz/RFAnalyzer/issues>
+https://github.com/demantz/RFAnalyzer/issues</a>
+<br /><br />
+或者您也可以发送邮件至
+<a href=mailto:rfanalyzerapp@gmail.com>rfanalyzerapp@gmail.com</a>。
+
+<h1>许可证</h1>
+<a href=http://www.gnu.org/licenses/gpl.html>GPL 第二版或更高版本</a>
+<br /><br />
+<small>本应用是自由软件；您可以重新分发和/或
+在自由软件基金会发布的 GNU 通用公共许可证条款下修改它；
+无论是许可证的第二版，还是（按您的选择）任何更高版本。
+<br /><br />
+本应用的分发希望它会有用，
+但没有任何保证；甚至没有适销性或特定用途适用性的默示保证。
+详情请参阅 GNU 通用公共许可证。
+<br /><br />
+您应该已经随本库收到了一份 GNU 通用公共许可证副本；
+如果没有，请写信给自由软件基金会：
+Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA</small>
+<br /><br />
+在本应用的 <a href=https://github.com/demantz/RFAnalyzer>GitHub 页面</a>获取源代码！
+
+<h1>第三方许可证</h1>
+本应用使用了以下第三方软件模块：
+
+<h2>pffft</h2>
+版权所有 (c) 2013 Julien Pommier ( pommier@modartt.com )
+<br /><br />
+基于来自 NETLIB 的 FFTPACKv4 原始 Fortran 77 代码
+(http://www.netlib.org/fftpack)，由 NCAR 的 Paul Swarztrauber 博士于 1985 年编写。
+<br /><br />
+经 NCAR fftpack 软件管理人员确认，以下
+FFTPACKv5 许可证适用于 FFTPACKv4 源代码。我的更改
+以相同条款发布。
+<br /><br />
+FFTPACK 许可证：
+<br /><br />
+http://www.cisl.ucar.edu/css/software/fftpack5/ftpk.html
+<br /><br />
+版权所有 (c) 2004 大气研究大学联盟（"UCAR"）。保留所有权利。
+由 UCAR 计算与信息系统实验室（NCAR）开发，
+www.cisl.ucar.edu。
+<br /><br />
+在满足以下条件的前提下，允许以源代码和二进制形式
+重新分发和使用本软件（无论是否经过修改）：
+<br /><br />
+- 未经事先书面许可，不得使用 NCAR 计算与信息系统实验室、
+大气研究大学联盟的名称或其赞助者或贡献者的名称
+来认可或推广本软件衍生的产品。
+<br /><br />
+- 源代码的重新分发必须保留上述版权声明、
+此条件列表以及以下免责声明。
+<br /><br />
+- 二进制形式的重新分发必须在文档和/或
+分发时提供的其他材料中复制上述版权声明、
+此条件列表以及以下免责声明。
+<br /><br />
+本软件按"原样"提供，不提供任何明示或默示的保证，
+包括但不限于适销性、特定用途适用性和非侵权性的保证。
+在任何情况下，贡献者或版权持有者均不对任何
+索赔、损害或其他责任负责，无论是在合同、侵权或其他方面，
+由本软件的使用或与之相关的行为引起。
+
+<h2>libhackrf</h2>
+本库是自由软件；您可以重新分发和/或
+在自由软件基金会发布的 GNU 通用公共许可证条款下修改它；
+无论是许可证的第二版，还是（按您的选择）任何更高版本。
+http://www.gnu.org/licenses/gpl.html GPL 第二版或更高版本
+
+<h2>libairspy</h2>
+本库是自由软件；您可以重新分发和/或
+在自由软件基金会发布的 GNU 通用公共许可证条款下修改它；
+无论是许可证的第二版，还是（按您的选择）任何更高版本。
+http://www.gnu.org/licenses/gpl.html GPL 第二版或更高版本
+
+<h2>libairspyhf</h2>
+本库是自由软件；您可以重新分发和/或
+在自由软件基金会发布的 GNU 通用公共许可证条款下修改它；
+无论是许可证的第二版，还是（按您的选择）任何更高版本。
+http://www.gnu.org/licenses/gpl.html GPL 第二版或更高版本
+
+<h2>libhydrasdr</h2>
+本库是自由软件；您可以重新分发和/或
+在自由软件基金会发布的 GNU 通用公共许可证条款下修改它；
+无论是许可证的第二版，还是（按您的选择）任何更高版本。
+http://www.gnu.org/licenses/gpl.html GPL 第二版或更高版本
+]]></string>
+
+</resources>
