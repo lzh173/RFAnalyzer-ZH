@@ -1,0 +1,1620 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="recording.html">
+      
+      
+        <link rel="next" href="settings.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>书签管理 - RF Analyzer 2.0 用户手册</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="RF Analyzer 2.0 用户手册" class="md-header__button md-logo" aria-label="RF Analyzer 2.0 用户手册" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RF Analyzer 2.0 用户手册
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              书签管理
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="RF Analyzer 2.0 用户手册" class="md-nav__button md-logo" aria-label="RF Analyzer 2.0 用户手册" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    RF Analyzer 2.0 用户手册
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="quickstart.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    快速入门
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="setup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    安装与设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ui-overview.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    用户界面
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sdr-source.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SDR 信号源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="fft.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FFT 与瀑布图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="demodulation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号解调
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="recording.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    录音与回放
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    书签管理
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="bookmarks.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    书签管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        书签管理器
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        书签收藏对话框
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="列表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表操作
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        管理在线列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电台
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="电台">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑电台
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="创建和编辑电台">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电台频率、带宽和模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        地址
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        呼号
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静噪
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        时间表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        筛选电台
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        波段
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="波段">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑波段
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="创建和编辑波段">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        起始和结束频率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        备注
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        子波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        筛选波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        设置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="设置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fft" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        在 FFT 中显示电台和波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        备份和还原
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入和导出
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="导入和导出">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        可用在线列表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="可用在线列表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#eibi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EiBi 数据库
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pota" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POTA 站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sota" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SOTA 站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="settings.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    应用设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="advanced.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附加信息
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="troubleshooting.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    故障排除与常见问题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="about.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        书签管理器
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        书签收藏对话框
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="列表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列表操作
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        管理在线列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电台
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="电台">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑电台
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="创建和编辑电台">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电台频率、带宽和模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        地址
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        呼号
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静噪
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        时间表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        筛选电台
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        波段
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="波段">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        创建和编辑波段
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="创建和编辑波段">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        起始和结束频率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        备注
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        子波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        筛选波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        设置
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="设置">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fft" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        在 FFT 中显示电台和波段
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        备份和还原
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入和导出
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="导入和导出">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        可用在线列表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="可用在线列表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#eibi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EiBi 数据库
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pota" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POTA 站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sota" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SOTA 站点
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">书签管理</h1>
+<p>RF Analyzer 提供全面的书签功能，让用户能够对电台和波段的各种信息进行书签标记：</p>
+<ul>
+<li><strong>电台</strong>："电台"一词用于表示通用的射频发射器或信号。例如广播电台、业余无线电操作员等。</li>
+<li><strong>波段</strong>：波段是一个带有描述的频率范围（例如业余无线电波段）</li>
+</ul>
+<p>电台和波段书签可以分类到列表中，并以列表形式或直接在 FFT 图中的覆盖元素形式查看。在这两种情况下，都可以基于频率范围、模式或搜索词进行筛选。电台和波段也可以标记为收藏，通过<a href="demodulation.html#书签">解调选项卡</a>中的收藏对话框快速访问。</p>
+<p>此外，还可以访问在线电台列表。目前支持：</p>
+<ul>
+<li><strong>EiBi 数据库</strong>（短波广播电台）</li>
+<li><strong>POTA</strong>（公园露营通联）站点</li>
+<li><strong>SOTA</strong>（山峰通联）站点</li>
+</ul>
+<h2 id="_2">书签管理器</h2>
+<p>书签管理器是访问 RF Analyzer 所有书签相关功能的主界面。可以通过浮动在控制抽屉上方的书签按钮进入。也可以通过解调选项卡中的按钮进入的"书签收藏"对话框访问。</p>
+<p>界面分为三个主要页面和一个设置页面，通过底部导航栏访问：</p>
+<ul>
+<li><strong>列表</strong>：用于分组电台和波段的逻辑文件夹。还包含特殊的<strong>在线列表</strong>（EiBi、POTA、SOTA）及自动更新设置。</li>
+<li><strong>电台</strong>：列出所有电台书签（包括来自在线列表的电台）。可按列表、在线列表、频率等进行筛选。</li>
+<li><strong>波段</strong>：列出所有波段。</li>
+<li><strong>设置</strong>：配置 FFT 中电台和波段的显示。管理备份、导入和导出书签。</li>
+</ul>
+<h2 id="_3">书签收藏对话框</h2>
+<p>书签收藏对话框提供对最重要书签电台和波段的快速访问，无需离开应用主界面。它显示您用红心图标标记的电台和波段列表（您的收藏）。点击对话框中的电台会立即将无线电调谐到存储的频率并应用保存的解调设置。点击波段会将视口移动到波段的起始和结束位置（如果您的 SDR 带宽/采样率支持）。</p>
+<h2 id="_4">列表</h2>
+<p>列表用于保持数据库的有序性（例如"航空频段"、"本地中继"、"海事"、"业余无线电波段"等）。要显示特定书签列表（或在线列表）的电台或波段，请使用列表卡片右侧的箭头按钮。这将自动导航到电台或波段页面，并将所选列表作为筛选条件。请注意，其他筛选条件（如频率范围等）保持不变。</p>
+<h3 id="_5">创建和编辑列表</h3>
+<p>您可以使用列表页面上的加号图标创建新列表。列表特定于一种类型：它们要么包含电台，要么包含波段，但不能同时包含两者。列表有一个颜色设置，在 FFT 图中显示电台或波段时会应用该颜色。</p>
+<h3 id="_6">列表操作</h3>
+<p>通过点击列表卡片上的三点菜单，您可以执行以下操作：</p>
+<ul>
+<li><strong>删除</strong>：移除列表及其所有内容。</li>
+<li><strong>编辑</strong>：重命名列表或更改其颜色。</li>
+<li><strong>导出</strong>：将此特定列表的内容保存到 JSON 文件。</li>
+<li><strong>复制/移动</strong>：批量处理列表中的电台或波段，将其整理到不同的列表中。</li>
+</ul>
+<h3 id="_7">管理在线列表</h3>
+<p>在线列表以卡片形式显示在列表页面中。每个卡片提供以下操作：</p>
+<ul>
+<li><strong>手动下载</strong>：立即从提供商的服务器触发更新。</li>
+<li><strong>定期后台更新</strong>：启用"自动更新"开关，并使用滑块设置定期更新间隔（例如每 24 小时）。</li>
+<li><strong>清除缓存</strong>：移除已下载的项目。</li>
+</ul>
+<p>卡片还会显示上次成功下载的时间。</p>
+<div class="admonition note">
+<p class="admonition-title">来自在线列表的电台</p>
+<p>从在线列表下载的电台与本地创建的书签处理方式相同。但是，它们不能单独编辑或删除（因为这将在下一次定期更新或手动下载时被覆盖）。如果您想编辑已下载的电台，请先将其复制到另一个列表中。</p>
+</div>
+<h2 id="_8">电台</h2>
+<h3 id="_9">创建和编辑电台</h3>
+<p>要创建新的电台书签，请按书签管理器电台页面右下角的浮动加号按钮，或按应用主屏幕上的书签按钮时弹出的菜单中的"添加电台书签"操作。要编辑电台，请先点击电台条目以展开它，然后按电台卡片右下角的三点菜单按钮，选择"编辑"选项。</p>
+<p>无论哪种方式，您都会进入"编辑电台"对话框，其中包含以下部分：</p>
+<ul>
+<li>名称</li>
+<li>收藏开关</li>
+<li>列表</li>
+<li>电台频率</li>
+<li>解调模式</li>
+<li>电台带宽</li>
+<li>备注</li>
+<li>地址（含国家）</li>
+<li>坐标</li>
+<li>呼号</li>
+<li>语言</li>
+<li>静噪</li>
+<li>时间表</li>
+</ul>
+<p>请注意，为简洁起见，并非所有部分默认都启用。如果某些部分缺失，您始终可以从"编辑电台"对话框底部添加它们。空的部分不会被保存。某些部分需要额外说明：</p>
+<h4 id="_10">电台频率、带宽和模式</h4>
+<p>当调谐到电台时，这些值将应用到解调设置中。有关这些参数的更多信息，请参考：</p>
+<ul>
+<li>电台频率 = <a href="demodulation.html#信道频率">信道频率</a></li>
+<li><a href="demodulation.html#缩放与带宽">带宽</a></li>
+<li>模式 = <a href="demodulation.html#解调模式">解调模式</a></li>
+</ul>
+<h4 id="_11">地址</h4>
+<p>地址部分包含国家字段和电台地址行。地址行可以包含任意文本，但旨在作为您在地图上可以找到的地址。对于 POTA 或 SOTA 站点，它包含公园或山峰的名称。</p>
+<p>如果电台书签设置了地址，您可以通过电台卡片三点菜单中的"在地图中打开"操作在地图上查看位置。请注意，如果没有坐标部分，此操作将仅使用此部分的地址，否则将使用精确坐标。</p>
+<h4 id="_12">坐标</h4>
+<p>在坐标部分，您可以输入经典坐标（纬度和经度）。也可以指定梅登黑德定位器。输入定位器或坐标将自动填充另一个属性。</p>
+<p>如果电台书签设置了坐标，您可以通过电台卡片三点菜单中的"在地图中打开"操作在地图上查看位置。</p>
+<h4 id="_13">呼号</h4>
+<p>此字段旨在保存（业余无线电）呼号。在广播和无线电通信中，呼号是发射台站的唯一标识符。ITU 前缀通常用于标识国家，呼号的其余部分是该国的一个单独台站。</p>
+<h4 id="_14">静噪</h4>
+<p>通过此部分，您可以指定在调谐到此电台时是否启用或禁用<a href="demodulation.html#静噪控制">静噪设置</a>。以下选项可用：</p>
+<ul>
+<li><strong>静噪启用</strong>：选择并调谐到此电台时，静噪设置将自动<em>打开</em>并设置为指定值。</li>
+<li><strong>静噪禁用</strong>：选择此电台时，静噪设置将自动<em>关闭</em>（如果之前已启用）。</li>
+<li><strong>静噪部分未选择</strong>：如果未选择静噪部分，在选择和调谐到此电台时，解调器的静噪设置保持不变。</li>
+</ul>
+<p>请注意，静噪阈值以 <a href="advanced.html#理解-dbdbm-和-dbfs">dBFS</a> 为单位。因此阈值可能因 SDR、增益和天线而异。RF Analyzer 目前尚不能自动补偿这一点。</p>
+<h4 id="_15">时间表</h4>
+<p>时间表提供关于此电台通常何时活动并发射的信息。主要用于从 <a href="bookmarks.html#eibi-数据库">EiBi 数据库</a>导入的广播电台。</p>
+<p>选择开始和结束时间（UTC），以及（如适用）电台活动的星期几。书签管理器包含一个筛选器，允许您只显示在当前日期和时间实际活动的电台。如果未设置时间表（所有值为空），则假定为全天候活动。</p>
+<h3 id="_16">筛选电台</h3>
+<p>筛选行允许您缩小列出的书签范围：</p>
+<ul>
+<li><strong>搜索</strong>：文本搜索（匹配名称、备注、国家、语言、呼号字段中的文本）。</li>
+<li><strong>列表</strong>：仅查看特定列表。</li>
+<li><strong>频率范围</strong>：仅查看指定起始和结束频率之间的电台。您可以将起始或结束频率留空（0 Hz）以创建"高于"或"低于"频率筛选。</li>
+<li><strong>调制模式</strong>：筛选特定模式如"USB"或"NFM"。</li>
+<li><strong>收藏</strong>：切换以仅查看您收藏（红心）的电台。</li>
+<li><strong>当前正在播放</strong>：基于存储的<a href="bookmarks.html#时间表">时间表</a>和当前时间进行筛选。</li>
+</ul>
+<h2 id="_17">波段</h2>
+<h3 id="_18">创建和编辑波段</h3>
+<p>波段代表频谱的片段。编辑器允许您定义：</p>
+<ul>
+<li>名称</li>
+<li>列表</li>
+<li>起始频率</li>
+<li>结束频率</li>
+<li>备注</li>
+<li>子波段</li>
+</ul>
+<h4 id="_19">起始和结束频率</h4>
+<p>这些值（以 Hz 为单位）描述了波段的起始和结束位置。当选择查看波段书签时，屏幕将移动以使起始频率正好在可见屏幕的左侧边缘，结束频率在 FFT 中可见屏幕的右侧边缘。</p>
+<h4 id="_20">备注</h4>
+<p>在备注字段中，您可以输入任何您希望与波段关联的文本。请注意，此字段也会通过<a href="#筛选波段">波段筛选</a>中的搜索字段进行搜索。</p>
+<h4 id="_21">子波段</h4>
+<p>您可以将波段划分为更小的部分（例如业余无线电波段的"CW"或"数据"部分）：</p>
+<ul>
+<li><strong>添加</strong>：在子波段编辑器中输入名称和范围，然后按确认按钮（勾号）。</li>
+<li><strong>编辑</strong>：点击现有的子波段以将其值加载到编辑器中。</li>
+<li><strong>删除</strong>：使用垃圾桶图标移除一个部分。</li>
+</ul>
+<h3 id="_22">筛选波段</h3>
+<p>波段可以按其父列表、频率范围或收藏状态进行筛选。还有一个搜索字段，允许您搜索波段名称或备注字段中的文本。</p>
+<h2 id="_23">设置</h2>
+<h3 id="fft">在 FFT 中显示电台和波段</h3>
+<p>您可以控制书签如何在瀑布图上显示为视觉覆盖：</p>
+<ul>
+<li><strong>在 FFT 中显示/隐藏</strong>：切换电台或波段标签在 FFT 图中的可见性。</li>
+<li><strong>FFT 自定义筛选</strong>：如果启用，您可以为 FFT 中的标签指定筛选设置。默认启用并初始化为空筛选，这意味着所有书签都会作为标签绘制在 FFT 屏幕上。如果禁用<strong>FFT 自定义筛选</strong>选项，则您在书签管理器的电台和波段屏幕中设置的筛选器会自动应用到 FFT 标签。</li>
+</ul>
+<h3 id="_24">备份和还原</h3>
+<ul>
+<li><strong>导出数据库</strong>：创建所有列表、电台和波段的完整备份到单个文件。</li>
+<li><strong>还原</strong>：用备份文件覆盖当前数据库。</li>
+</ul>
+<div class="admonition warn">
+<p class="admonition-title">警告：数据丢失</p>
+<p>还原操作是不可恢复的；始终在还原前创建新的备份。</p>
+</div>
+<h3 id="_25">导入和导出</h3>
+<p>使用<strong>导入电台/波段</strong>选项可以从文件导入书签。支持的导入格式/来源：</p>
+<ul>
+<li><strong>RF Analyzer JSON</strong>：从 RF Analyzer 导出的 JSON 文件导入。</li>
+<li><strong>SDR# 频率</strong>：导入通常在 SDR# 根目录中的 <code>Frequencies.xml</code> 文件。</li>
+<li><strong>SDR++ JSON</strong>：导入 SDR++ 根目录中的 <code>frequency_manager_config.json</code> 文件。</li>
+</ul>
+<p>使用<strong>导入默认波段计划</strong>选项，可以导入一套预设的波段计划：</p>
+<ul>
+<li>业余无线电波段计划（您所在区域的 IARU 波段计划）</li>
+<li>ISM、海事和航空波段</li>
+</ul>
+<p>最后，如果您从 RF Analyzer 版本 1.13 升级，<strong>旧版导入</strong>选项可用于将旧书签数据库迁移到新系统。</p>
+<h4 id="_26">导入模式</h4>
+<p>导入电台和波段时，它们必须放置在列表内。处理方式可以通过<em>导入模式</em>选择。在导入文件被选择并解析后可以设置：</p>
+<ul>
+<li><strong>原样导入</strong>：按原样导入。如果导入文件包含波段和电台的列表名称，它们将分别被归类到相应的列表中。如果某个列表尚不存在，则自动创建。如果有电台或波段没有设置列表名称，将为它们创建一个具有默认名称的新列表。</li>
+<li><strong>导入到单个列表</strong>：此模式允许您为电台选择一个现有列表，为所有导入的波段选择另一个现有列表。导入文件中的所有列表信息都将被丢弃而不使用。</li>
+<li><strong>带前缀导入</strong>：导入的电台和波段将按照导入文件中的指定放入列表（就像<em>原样导入</em>选项一样）。但所有列表名称都将带有一个您输入的前缀标签。</li>
+</ul>
+<h2 id="_27">可用在线列表</h2>
+<h3 id="eibi">EiBi 数据库</h3>
+<p>一个备受尊敬的社区数据库，用于国际短波广播。包含电台名称、语言和复杂的季节性时间表。</p>
+<p>访问 <a href="http://eibispace.de">eibispace.de</a> 获取更多信息。</p>
+<p>关于定期更新的配置和其他在线列表的一般说明，请参见<a href="bookmarks.html#管理在线列表">在线列表</a>。</p>
+<h3 id="pota">POTA 站点</h3>
+<p>公园露营通联（Parks-on-the-Air）计划的实时"站点"。这些书签是动态的，会随着业余无线电操作员在不同公园和频率之间移动而更新。启用合理的定期更新以跟上最新活动，并能够将激活者的发射与其站点数据进行匹配。</p>
+<p>关于定期更新的配置和其他在线列表的一般说明，请参见<a href="bookmarks.html#管理在线列表">在线列表</a>。</p>
+<h3 id="sota">SOTA 站点</h3>
+<p>山峰通联（Summits-on-the-Air）的实时活动。与 <a href="bookmarks.html#pota-站点">POTA</a> 类似，这些条目帮助您找到从世界各地山峰顶发射的"激活者"。</p>
+<p>关于定期更新的配置和其他在线列表的一般说明，请参见<a href="bookmarks.html#管理在线列表">在线列表</a>。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.instant", "search.suggest", "search.highlight"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

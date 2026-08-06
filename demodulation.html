@@ -1,0 +1,1212 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="fft.html">
+      
+      
+        <link rel="next" href="recording.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>信号解调 - RF Analyzer 2.0 用户手册</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="RF Analyzer 2.0 用户手册" class="md-header__button md-logo" aria-label="RF Analyzer 2.0 用户手册" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RF Analyzer 2.0 用户手册
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              信号解调
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="RF Analyzer 2.0 用户手册" class="md-nav__button md-logo" aria-label="RF Analyzer 2.0 用户手册" data-md-component="logo">
+      
+  <img src="assets/logo.png" alt="logo">
+
+    </a>
+    RF Analyzer 2.0 用户手册
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="quickstart.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    快速入门
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="setup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    安装与设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ui-overview.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    用户界面
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sdr-source.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SDR 信号源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="fft.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FFT 与瀑布图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号解调
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="demodulation.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号解调
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        解调模式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        音频控制
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信道频率
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        缩放与带宽
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静噪控制
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        保持信道居中
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        选择正确的解调模式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        解调模式特征
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="解调模式特征">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#am-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AM - 调幅
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fm-nfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        窄带 FM - NFM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fm-wfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        宽带 FM - WFM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usb-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        USB - 上边带
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lsb-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LSB - 下边带
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cw-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CW - 等幅波 / 莫尔斯电码
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信号识别更多资源
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="recording.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    录音与回放
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bookmarks.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    书签管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="settings.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    应用设置
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="advanced.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    附加信息
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="troubleshooting.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    故障排除与常见问题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="about.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        解调模式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        音频控制
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信道频率
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        缩放与带宽
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静噪控制
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        保持信道居中
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        选择正确的解调模式
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        解调模式特征
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="解调模式特征">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#am-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AM - 调幅
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fm-nfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        窄带 FM - NFM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fm-wfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        宽带 FM - WFM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usb-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        USB - 上边带
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lsb-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LSB - 下边带
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cw-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CW - 等幅波 / 莫尔斯电码
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信号识别更多资源
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">解调选项卡</h1>
+<p>当您用 SDR 接收信号或回放 IQ 文件时，<strong>解调选项卡</strong>允许您实际收听并微调特定信号。在这里您可以选择解调模式（如 AM 或 FM），调整解调参数和音频电平。</p>
+<hr />
+<h2 id="_2">解调模式</h2>
+<p>选择正确的<strong>解调模式</strong>至关重要。如果您没有为给定信号使用正确的模式，结果将是失真的音频——或者只是噪声。解调器负责解码原始音频或数据是如何嵌入在射频信号中的，使用错误的模式就像试图用激光唱针播放黑胶唱片——您不会得到音乐，只会得到噪声。</p>
+<p>使用右上角的下拉菜单选择您想要的解调模式。本应用支持：</p>
+<ul>
+<li><strong>AM</strong> - 调幅</li>
+<li><strong>nFM</strong> - 窄带调频</li>
+<li><strong>wFM</strong> - 宽带调频</li>
+<li><strong>LSB</strong> - 下边带（单边带 - SSB）</li>
+<li><strong>USB</strong> - 上边带（单边带 - SSB）</li>
+<li><strong>CW</strong> - 等幅波（或更常见：莫尔斯电码）</li>
+</ul>
+<p>每种模式用于频谱的不同部分，通常可以通过<strong>频率</strong>（使用<strong>波段计划</strong>）或 FFT/瀑布图中的<strong>视觉特征</strong>来猜测调制类型。更多信息请参见<a href="#选择正确的解调模式">选择正确的解调模式</a>。</p>
+<hr />
+<h2 id="_3">音频控制</h2>
+<ul>
+<li><strong>扬声器图标</strong> - 点击以静音或取消静音音频输出。</li>
+<li><strong>音量百分比</strong> - 点击数字以调出音量滑块。</li>
+</ul>
+<hr />
+<h2 id="_4">信道频率</h2>
+<p><strong>信道频率</strong>决定解调器工作的频率。这与选择捕获频谱中心的信号源频率不同。信道频率可以在接收信号频谱内的任何位置选择，该频谱以信号频率为中心（加减采样率的一半（以 Hz 为单位））。</p>
+<p>有几种方法可以设置<strong>信道频率</strong>：</p>
+<ol>
+<li><strong>直接输入</strong>频率文本框。文本框设置为插入模式，这意味着您可以直接<em>覆盖</em>当前值。按键盘上的回车键或<strong>应用</strong>按钮可设置新频率。</li>
+<li><strong>使用文本框下方的调谐轮</strong> - 向左或向右滑动或快甩调谐轮。步长由当前解调模式决定。（注意：如果需要，可以通过<a href="settings.html#反向调谐轮">反向调谐轮</a>设置反转调谐轮的方向。）</li>
+<li><strong>拖动 FFT 视图中的信道选择器</strong>（橙色拖动手柄）。</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">快速调谐</p>
+<p>调谐轮非常适合小的频率变化。对于较大的跳跃，直接输入频率或拖动 FFT 图中的选择器更快。可以输入超出当前接收频谱范围的频率。然后 RF Analyzer 会在可能的情况下自动重新调谐 SDR。</p>
+</div>
+<hr />
+<h2 id="_5">缩放与带宽</h2>
+<ul>
+<li><strong>缩放</strong> - 调整 FFT/瀑布图视口相对于信号源频带宽度的宽窄。将滑块完全向左滑动时，可以看到从 SDR 接收到的整个频谱。向右滑动将围绕信道频率放大。</li>
+<li><strong>信道带宽 (Hz)</strong> - 定义应解调的信道频率周围信号带宽的大小。这会影响音频清晰度以及拾取多少噪声或相邻信号。带宽也可以通过拖动 FFT 视图中的灰色拖动手柄来更改。</li>
+</ul>
+<hr />
+<h2 id="_6">静噪控制</h2>
+<p><strong>静噪</strong>设置音频输出所需的最小信号强度（阈值）。这有助于在没有活动信号时消除背景噪声。默认情况下，静噪设置是禁用的，这意味着音频解调始终处于激活状态，与信号强度无关。启用后，静噪指示器会出现在 FFT 图的信道选择器中。</p>
+<p>静噪也可以通过上下拖动 FFT 视图中静噪指示器上的绿色/红色拖动手柄来更改。如果当前信号强度（在信道带宽内）高于静噪阈值，指示器变为绿色（解调激活）。否则，指示器变为红色，解调停止。</p>
+<p>静噪也可用于自动启动和停止录音机（参见<a href="recording.html#录音选项">录音选项</a>）。</p>
+<hr />
+<h2 id="_7">保持信道居中</h2>
+<p>在选项卡底部，您会找到一个标有<strong>"保持信道居中"</strong>的开关。</p>
+<ul>
+<li><strong>启用</strong> - FFT 显示将自动移动以使信道选择器在调谐到新频率时居中。</li>
+<li><strong>禁用</strong> - FFT 视图保持静止；只有信道指示器移动。如果指示器滚出视图，显示将跟随。</li>
+</ul>
+<p>这为您提供了与频谱显示交互的灵活性——要么让选定的信号保持聚焦，要么保持更广阔的波段概览。</p>
+<hr />
+<h2 id="_8">选择正确的解调模式</h2>
+<p>以下有几种方法可以确定使用哪种解调模式：</p>
+<ol>
+<li><strong>按频率范围（查看波段计划）</strong>
+   许多无线电服务在固定频段上运行，并使用特定的调制类型。业余无线电、航空频段、FM 广播等都有明确的标准。
+   业余无线电频段和其他服务通常有发布的波段计划。这些有助于确定在给定频率上预期使用哪种模式。<ul>
+<li><a href="https://www.iaru-r2.org/en/reference/band-plans/">IARU 波段计划（业余无线电）</a></li>
+<li><a href="https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation">US FCC 频率分配</a></li>
+</ul>
+</li>
+<li><strong>查看 FFT 和瀑布图</strong>
+   不同模式在频谱显示中有独特的形状和行为。请参见以下示例以获得视觉提示。</li>
+</ol>
+<hr />
+<h2 id="_9">解调模式特征</h2>
+<h3 id="am-">AM - 调幅</h3>
+<p><img alt="AM 示例" src="./assets/am.png" style="height: 500px" /></p>
+<p>用于：
+- 短波广播
+- 航空（航空频段）
+- 部分 CB 无线电</p>
+<p>典型带宽：<strong>6-10 kHz</strong></p>
+<p>视觉特征：
+- 中心频率周围的对称峰值
+- 固定带宽</p>
+<hr />
+<h3 id="fm-nfm">窄带 FM - NFM</h3>
+<p><img alt="NFM 示例" src="./assets/fm_narrow.png" style="height: 500px" /></p>
+<p>用于：
+- 业余无线电语音（VHF/UHF）
+- 公共安全和公用事业通信
+- 海事 VHF</p>
+<p>典型带宽：<strong>12.5-25 kHz</strong></p>
+<p>视觉特征：
+- 顶端平坦的单个峰值
+- 瀑布图中稳定、狭窄的痕迹
+- 很少或没有可见的边带</p>
+<hr />
+<h3 id="fm-wfm">宽带 FM - WFM</h3>
+<p><img alt="WFM 示例" src="./assets/fm_wide.png" style="height: 500px" /></p>
+<p>用于：
+- 商用 FM 广播（88-108 MHz）</p>
+<p>典型带宽：<strong>100-200 kHz</strong></p>
+<p>视觉特征：
+- 宽泛、密集的信号
+- 高度调制（瀑布图忙碌）
+- 通常伴有强烈的立体声导频音（~19 kHz）</p>
+<hr />
+<h3 id="usb-">USB - 上边带</h3>
+<p><img alt="USB 示例" src="./assets/usb.png" style="height: 500px" /></p>
+<p>用于：
+- 10 MHz 以上的业余无线电 SSB
+- HF 海事和航空频段的语音通信
+- 数字模式（如 FT8 或 PSK31）的音频（解调）调制</p>
+<p>典型带宽：<strong>2.4-3 kHz</strong></p>
+<p>视觉特征：
+- 仅可见载波的上侧
+- 下侧边缘锐利
+- 无中心峰值（载波被抑制）</p>
+<hr />
+<h3 id="lsb-">LSB - 下边带</h3>
+<p><img alt="LSB 示例" src="./assets/lsb.png" style="height: 500px" /></p>
+<p>用于：
+- 10 MHz 以下的业余无线电 SSB</p>
+<p>典型带宽：<strong>2.4-3 kHz</strong></p>
+<p>视觉特征：
+- 仅可见载波的下侧
+- 上侧边缘锐利
+- 无载波尖峰</p>
+<h3 id="cw-">CW - 等幅波 / 莫尔斯电码</h3>
+<p><img alt="CW 示例" src="./assets/morse.png" style="height: 500px" /></p>
+<p>用于：
+- 业余无线电</p>
+<p>典型带宽：<strong>~100 Hz</strong></p>
+<p>视觉特征：
+- 单个锐利的载波，开关状态变化
+- 瀑布图中可见莫尔斯电码模式（划和点）</p>
+<hr />
+<h2 id="_10">信号识别更多资源</h2>
+<p>如果您不确定所观察的信号类型，以下资源可帮助您识别各种射频信号，包括模拟音频：</p>
+<ul>
+<li>
+<p><strong>信号识别 Wiki</strong>
+  一个全面的社区驱动指南，包含各种信号的音频样本和瀑布图图像：
+  <a href="https://www.sigidwiki.com/wiki/Signal_Identification_Guide">sigidwiki.com</a></p>
+</li>
+<li>
+<p><strong>HFUnderground 信号识别</strong>
+  专注于 HF 和 MW 频段，此 Wiki 包含详细的条目，包括模式、频率、带宽和视觉特征：
+  <a href="https://www.hfunderground.com/wiki/index.php/Signal_Identification">hfunderground.com</a></p>
+</li>
+<li>
+<p><strong>Tektronix 射频信号电子指南</strong>
+  提供解读频谱图和理解信号随时间行为的见解：
+  <a href="https://www.tek.com/en/documents/how-guide/eguide-rf-signals">Tektronix eGuide to RF Signals</a></p>
+</li>
+<li>
+<p><strong>理解射频频谱 - 视觉指南</strong>
+  一个提供射频频谱和常见信号类型视觉讲解的 YouTube 视频：
+  <a href="https://www.youtube.com/watch?v=heCwyGVAYV0">在 YouTube 上观看</a></p>
+</li>
+</ul>
+<hr />
+<h2 id="_11">总结</h2>
+<p>现在您已经能够解调音频信号了！通过分析 FFT 和瀑布图来培养识别信号调制设置的良好直觉会随着时间的推移自然形成！一个很好的练习方式是在业余无线电频段上录制一段短暂的 IQ 数据，然后循环回放，这样您可以轻松尝试各种解调设置。请前往<a href="recording.html">录音</a>章节！</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.instant", "search.suggest", "search.highlight"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
