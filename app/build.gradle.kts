@@ -35,7 +35,7 @@ android {
             buildConfigField("boolean", "IS_FOSS", "false")
             buildConfigField("boolean", "DONATION_DIALOG_ENABLED", "false")
             resValue("string", "flavor_name", "Google Play")
-            resValue("string", "app_name", "RF Analyzer")
+            resValue("string", "app_name", "RF分析器")
         }
         create("foss") {
             dimension = "distribution"
@@ -43,7 +43,7 @@ android {
             buildConfigField("boolean", "IS_FOSS", "true")
             buildConfigField("boolean", "DONATION_DIALOG_ENABLED", "true")
             resValue("string", "flavor_name", "FOSS")
-            resValue("string", "app_name", "RF Analyzer (FOSS)")
+            resValue("string", "app_name", "RF分析器 (FOSS)")
         }
     }
 

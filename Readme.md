@@ -1,7 +1,6 @@
 # RF Analyzer for Android
 
-**RF Analyzer** 是一款 Android 平台上的实时频谱分析应用， using SDR
-hardware such as HackRF and RTL-SDR. It displays live **FFT and waterfall
+**RF Analyzer** 是一款 Android 平台上的实时频谱分析应用， 使用SDR硬件类似Hackrf与RTL-SDR. It displays live **FFT and waterfall
 plots** of the radio frequency (RF) spectrum and supports **demodulation**,
 **recording**, and more.
 
@@ -10,6 +9,39 @@ flying through the airwaves, RF Analyzer makes exploring the RF world from your
 phone both practical and fun.
 
 ![RF Analyzer Screenshot](./resources/graphics/appstore/feature_graphic.png)
+
+
+---
+
+## 🌏 中文汉化说明
+
+由lzh173（BI7KGA）进行简体中文汉化。
+
+### 汉化分支说明
+- 这是一个社区维护的汉化分支，可能**不会与原版同步更新**
+- 如果你找到了翻译问题，请在GitHub提交issues，如果可以，请你直接提交Pr。
+- 如果出现bug，请你优先检查原版是否有一样的问题，如果仍存在，就在**原版仓库**提交issues，而不是在这里。
+
+### 商标与品牌声明
+根据原版许可证声明，以下资产**不在GPL覆盖范围内**，归原版权持有者所有：
+- 应用名称 "RF Analyzer"
+- 原版Logo和应用图标
+- 任何其他品牌元素（包括但不限于推广图片和截图）
+
+因此，**汉化版已替换应用名称为"RF分析器"，并使用了自定义图标**。如果你分发修改版，请勿使用原版名称或Logo。
+
+### 构建标志位
+汉化版在 `app/build.gradle.kts` 中增加了以下构建标志位，方便自定义编译：
+
+- `IS_FOSS` — 是否为FOSS版本（影响计费/捐赠逻辑）
+- `DONATION_DIALOG_ENABLED` — **捐赠弹窗开关**（`defaultConfig` 默认 `false`，FOSS flavor 为 `true`）
+  - 设为 `true`：停止分析器时定期弹出捐赠对话框
+  - 设为 `false`：完全禁用弹窗
+
+
+
+
+
 
 ---
 
@@ -96,27 +128,6 @@ Paypal: https://paypal.me/dennismantz
 
 Bitcoin: bc1qnzuvkpxd08grw505aurw45y7rty60554kd2ja2
 
----
-
-## 🌏 中文汉化说明
-
-本项目已进行**简体中文汉化**，所有用户界面的标签、按钮、对话框、提示信息等均已翻译为中文。
-
-### 汉化分支说明
-- 这是一个社区维护的汉化分支，可能**不会与原版同步更新**
-- 汉化直接修改了源代码中的硬编码英文字符串，未引入新的依赖或框架
-- 所有翻译均在 `app/src/main/java/com/mantz_it/rfanalyzer/ui/` 目录下的 Kotlin 源文件中
-- `strings.xml` 中的关于页面信息也已翻译
-- 编码采用 UTF-8，确保中文字符正常显示
-
-### 注意事项
-- 应用名称 "RF Analyzer" 及品牌标识保持英文不变
-- 技术术语（如 FFT、AGC、SDR、VGA、LNA 等）保留英文缩写
-- 单位符号（如 Hz、dB、MHz、Sps）保持原样
-- 第三方许可证和法律声明在 `关于` 页面中已翻译
-- 若升级原版代码，需要重新应用翻译
-
----
 
 ## About the Author
 
